@@ -1,0 +1,12 @@
+"AddonInfo"
+{
+    	addontitle             "German Grenade (Stick Grenade)"
+    	addonversion           "1.0"
+    	addonauthor            "Arman Ossi Loko. Drown, Megamawman"
+      addonauthorSteamID     "thedeadviper"
+      addonContent_Campaign  0
+    	addonDescription       "TBA"
+
+		content_WeaponModel    1
+		content_weapon         1
+}

@@ -1,0 +1,46 @@
+VertexLitGeneric
+{
+
+	// MAIN SETTINGS
+	$basetexture                "models/weapons/items/german_grenade/german_grenade_d"
+	$bumpmap                    "models/weapons/items/german_grenade/german_grenade_n"
+
+	// PHONG SHADING
+	$phong                      1
+	$phongboost                 1
+	$phongfresnelranges         "[1 2.5 0.5]"
+	$phongtint                  "[.8 .8 1]"
+	//$phongexponenttexture       "models/weapons/items/german_grenade/german_grenade_g"
+	$normalmapalphaphongmask    1
+
+	// ENVIRONMENT REFLECTION
+	$envmap                     env_cubemap
+	$envmaptint                 "[.004 .004 .004]"
+	$envmapfresnel              1
+	$envmapFresnelMinMaxExp     "[0 0 .5]"
+	$normalmapalphaenvmapmask   1
+
+	// BLOOD
+	$detail                     "models/infected/hunter/hunter_01_detail.vtf"
+	$detailscale                1
+	$detailblendfactor          0.001
+	$detailblendmode            0
+	$detailAmount               0
+
+	Proxies
+	{
+
+		BloodyHands
+		{
+			resultVar           $detailAmount
+		}
+
+		Equals
+		{
+			srcVar1             $detailAmount
+			resultVar           $detailblendfactor
+		}
+
+	}
+
+}
